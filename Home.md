@@ -1,6 +1,6 @@
-Welcome to the Open with Livestreamer Firefox Addon wiki!
+**Welcome to the Open with Livestreamer Firefox Addon wiki!**
 
-Some example configuration ([Livestreamer](http://livestreamer.tanuki.se/) + [mpv](http://mpv.io/)):
+Some example configuration ([Livestreamer](http://livestreamer.tanuki.se/) + [mpv](http://mpv.io/)):  
 * Windows:
 Path to livestreamer `C:\livestreamer-v1.11.1\livestreamer.exe`
 Stream quality `best`
