@@ -4,9 +4,14 @@ Some example configuration ([Livestreamer](http://livestreamer.tanuki.se/) + [mp
 * Windows:  
 _Path to livestreamer_ `C:\livestreamer-v1.11.1\livestreamer.exe`  
 _Stream quality_ `best`  
-_Optional arguments for livestreamer_ `--player=C:\mpv-x86_64-latest\mpv.exe,--no-cache`  
+_Optional arguments for livestreamer_ `--player=C:\mpv-x86_64-latest\mpv.exe --no-cache` 
+ 
 * Linux:  
 _Path to livestreamer_ `/usr/bin/livestreamer`  
 _Stream quality_ `best`  
-_Optional arguments for livestreamer_ `--player=mpv,--no-cache`  
+_Optional arguments for livestreamer_ `--player=mpv --no-cache`  
 
+
+Note:
+
+If you want to pass multiple arguments to livestreamer itself, seperate them with commas. The above example passes no-cache directly to mpv
