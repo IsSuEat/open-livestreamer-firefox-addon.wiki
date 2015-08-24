@@ -14,4 +14,6 @@ _Optional arguments for livestreamer_ `--player=mpv --no-cache`
 
 Note:
 
-If you want to pass multiple arguments to livestreamer itself, seperate them with commas. The above example passes no-cache directly to mpv
+The above example passes no-cache directly to mpv.
+If you want to pass multiple arguments to livestreamer itself, seperate them with commas, like so:
+`--player-no-close,--player=mpv,--retry-open=5`
